@@ -1,0 +1,7 @@
+streamlit
+torch
+torchvision
+pillow
+opencv-python
+numpy
+streamlit_image_comparison
